@@ -82,14 +82,13 @@ configuration. The permissions is op-only by default, and the pnode is
 Configuration
 -------------
 
-Detailed customization instructions will come soon, but an example
-configuration can be found here:
+See here for "The Other Side" setup:
 
-<https://raw.githubusercontent.com/elBukkit/MagicWorlds/master/src/main/resources/examples/otherside/config.yml>
+<https://github.com/elBukkit/MagicWorlds/tree/master/src/main/resources/examples/otherside>
 
 When combined with a custom version of the Phase spell:
 
-<https://raw.githubusercontent.com/elBukkit/MagicWorlds/master/src/main/resources/examples/otherside/spells.yml>
+<https://raw.githubusercontent.com/elBukkit/MagicWorlds/master/src/main/resources/examples/otherside/magic/spells/otherside_phase.yml>
 
 MagicWorlds will give players a strange, alternate dimension to travel
 to. Using the same seed for both the normal and "other" world creates a
