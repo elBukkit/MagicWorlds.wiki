@@ -1,17 +1,15 @@
 Introduction
 ------------
 
-MagicWorlds was born from
-[Magic](/elBukkit/MagicPlugin/wiki)'s chest
-populator. It is now a stand-alone plugin with some powerful world
-modification features that you can use to create customized alternate
-realities on your own server.
+MagicWorlds is a world and swap modification plugin with some powerful features that you can use to create customized alternate realities on your own server.
+
+It is not meant to be an all-purpose world gen plugin, there are many good plugins out there for that. MagicWorlds excels at:
+
+* Customizing or replacing vanilla mob spawns with Magic mobs
+* Creating a parallel world for use with the Phase spell
+* Setting up randomly spawning Automata
 
 [![Introduction Video](http://img.youtube.com/vi/nmy-lBl60Ko/0.jpg)](http://www.youtube.com/watch?v=nmy-lBl60Ko)
-
-*Development builds of this project can be acquired at the provided
-continuous integration server. These builds have not been approved by
-the BukkitDev staff. Use them at your own risk.*
 
 [![Plugin
 Demo](https://lh4.googleusercontent.com/-IjEM_tFCbEw/U1Goz4OFelI/AAAAAAAAANY/kTo9ina8nNg/w150-h47-no/PluginDemo.png)](http://mine.elmakers.com//)[![Build
@@ -24,32 +22,14 @@ Please use [our issue tracker](/elBukkit/MagicWorlds/issues)
 for all bug reports, issues, feature requests, etc. It is searchable, so
 you can see if your problem is already known, or maybe your idea already
 had :)
+
 Installing
 ----------
 
-MagicWorlds requires *either* Magic or MagicLib to function. If Magic is
-present, MagicWorlds will also be able to cast spells and create wands.
-The entity and block replacement functionality can still be used if only
-MagicLib is present. Do not install both MagicLib and Magic, they are
-redundant and may conflict with one another!
+MagicWorlds requires the Magic plugin to function. Otherwise, just drop the MagicWorlds jar in as normal and then add some configs.
 
 [![Magic
 Plugin](https://lh3.googleusercontent.com/-vioMcVY7LUs/U1qJIB1cUeI/AAAAAAAAAS8/Lxxnv-9KGRc/w150-h47-no/Magic.png)](/elBukkit/MagicPlugin/wiki)[![MagicLib](https://lh5.googleusercontent.com/-L-oWWjJoUC4/U1qJIF0GXpI/AAAAAAAAAS4/p4ClQZJfE4A/w150-h47-no/MagicLib.png)](/elBukkit/MagicLib/wiki)
-
-Configuration
--------------
-
-No configuration is required, though the plugin is extremely
-customizable. It can be simply dropped into your plugins folder to start
-finding wands in chests!
-
-See the default configuration to get an idea of what the plugin will do
-if left uncustomized:
-
-<https://raw.githubusercontent.com/elBukkit/MagicWorlds/master/src/main/resources/config.yml>
-
-If the Magic plugin is not present, the default configuration of
-MagicWorlds will do nothing.
 
 Customized Worlds
 -----------------
@@ -82,6 +62,13 @@ configuration. The permissions is op-only by default, and the pnode is
 Configuration
 -------------
 
+MagicWorlds does not do anything by default once installed. you will need to add some configs.
+
+See [the examples folder](https://github.com/elBukkit/MagicWorlds/tree/master/src/main/resources/examples) for a few ideas of what you can do.
+
+The Other Side
+--------------
+
 See here for "The Other Side" setup:
 
 <https://github.com/elBukkit/MagicWorlds/tree/master/src/main/resources/examples/otherside>
@@ -104,30 +91,11 @@ World](https://lh4.googleusercontent.com/-QeSWTPs944I/U0d5_RuK04I/AAAAAAAAAKY/iG
 ![Other
 World](https://lh5.googleusercontent.com/-qcl2Ij_MWQU/U0d5_fwNGTI/AAAAAAAAAKc/GvdVpzDuseY/w935-h553-no/2014-04-10_22.11.39.png)
 
-Metrics Collection
-------------------
+Randomly Spawning Magic Mobs
+----------------------------
 
-[{{http://mcstats.org/signature/magicworlds.png|MagicWorlds
-Metrics}}](http://mcstats.org/plugin/MagicWorlds)
+MagicWorlds can be set up to replace a random selection of naturally-spawning mobs with Magic Mobs. See [this example config](https://github.com/elBukkit/MagicWorlds/blob/master/src/main/resources/examples/mixins/magicmobs.yml). This file can be dropped directly into plugins/MagicWorlds and customized as you wish.
 
-This plugin uses [Hidendra's plugin metrics
-system](https://forums.bukkit.org/threads/mcstats-plugin-metrics-r7-easy-advanced-plugin-statistics.77352/).
-The information sent to [mcstats.org](http://mcstats.org) is completely
-anonymous, publicly viewable, and includes the following metrics:
-
--   A unique identifier
--   The server's version of Java
--   Whether the server is in offline or online mode
--   The plugin's version
--   The server's version
--   The OS version/name and architecture
--   The core count for the CPU
--   The number of players online
--   The Metrics version
-
-Opting out of this service can be done by editing plugins/Plugin
-Metrics/config.yml and changing opt-out to true, or by editing this
-plugin's config.yml and changing "metrics\_level" to 0.
 
 Changelog
 ---------
