@@ -29,7 +29,7 @@ Installing
 MagicWorlds requires the Magic plugin to function. Otherwise, just drop the MagicWorlds jar in as normal and then add some configs.
 
 [![Magic
-Plugin](https://lh3.googleusercontent.com/-vioMcVY7LUs/U1qJIB1cUeI/AAAAAAAAAS8/Lxxnv-9KGRc/w150-h47-no/Magic.png)](/elBukkit/MagicPlugin/wiki)[![MagicLib](https://lh5.googleusercontent.com/-L-oWWjJoUC4/U1qJIF0GXpI/AAAAAAAAAS4/p4ClQZJfE4A/w150-h47-no/MagicLib.png)](/elBukkit/MagicLib/wiki)
+Plugin](https://lh3.googleusercontent.com/-vioMcVY7LUs/U1qJIB1cUeI/AAAAAAAAAS8/Lxxnv-9KGRc/w150-h47-no/Magic.png)](/elBukkit/MagicPlugin/wiki)
 
 Customized Worlds
 -----------------
