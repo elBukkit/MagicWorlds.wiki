@@ -1,4 +1,14 @@
-Introduction
+# Obsolete!
+
+As of Magic 8.2, MagicWorlds is obsolete.
+
+If you are up to date on Magic, you can move your MagicWorld configs to `plugins/Magic/worlds` and delete the MagicWorlds plugin.
+
+If you were using MagicWorlds for any of the provided example survival add-ons (such as spawning magic mobs naturally, putting SP in chests or the "other side" world) you can also simply turn on one of the builtin examples. See here for more info:
+
+https://github.com/elBukkit/MagicPlugin/wiki/Examples#survival-add-ons
+
+Introduction (Left here if you need it!)
 ------------
 
 MagicWorlds is a world and swap modification plugin with some powerful features that you can use to create customized alternate realities on your own server.
